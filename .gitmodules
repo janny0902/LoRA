@@ -3,4 +3,4 @@
 	url = https://github.com/huggingface/peft
 [submodule "microsoft-LoRA"]
 	path = microsoft-LoRA
-	url = https://github.com/microsoft/LoRA
+	url = https://github.com/janny0902/microsoft-LoRA.git
