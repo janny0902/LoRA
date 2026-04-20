@@ -1,0 +1,6 @@
+[submodule "huggingface-peft"]
+	path = huggingface-peft
+	url = https://github.com/huggingface/peft
+[submodule "microsoft-LoRA"]
+	path = microsoft-LoRA
+	url = https://github.com/microsoft/LoRA
